@@ -22,15 +22,15 @@ jobs:
       - name: Compile native Windows mouse hook engine (C#)
         shell: pwsh
         run: |
-          New-Item -ItemType Directory -Force -Path native/bin | Out-Null
+          New-Item -ItemType Directory -Force -Path native\bin | Out-Null
           & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" `
             /nologo /optimize+ /target:exe `
-            /out:native/bin/mouse-engine.exe `
+            /out:native\bin\mouse-engine.exe `
             /reference:System.Web.Extensions.dll `
             /reference:System.Management.dll `
-            native/MouseEngine.cs
+            native\MouseEngine.cs
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          Get-Item native/bin/mouse-engine.exe
+          Get-Item native\bin\mouse-engine.exe
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
