@@ -8,7 +8,7 @@
   "scripts": {
     "build:engine": "powershell -NoProfile -Command \"New-Item -ItemType Directory -Force -Path native\\bin | Out-Null; & $env:WINDIR\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe /nologo /optimize+ /target:exe /out:native\\bin\\mouse-engine.exe /reference:System.Web.Extensions.dll /reference:System.Management.dll native\\MouseEngine.cs\"",
     "start": "electron .",
-    "build:win": "electron-builder --win --x64"
+    "build:win": "electron-builder --win --x64 --publish never"
   },
   "devDependencies": {
     "electron": "^32.2.0",
