@@ -43,14 +43,17 @@
           "target": "portable",
           "arch": ["x64"]
         }
-      ],
-      "artifactName": "PX-MacroMouse-${version}-${target}-x64.${ext}"
+      ]
     },
     "nsis": {
+      "artifactName": "PX-MacroMouse-${version}-Setup-x64.${ext}",
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
+    },
+    "portable": {
+      "artifactName": "PX-MacroMouse-${version}-Portable-x64.${ext}"
     }
   }
 }
